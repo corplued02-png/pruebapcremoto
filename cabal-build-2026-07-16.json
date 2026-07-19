@@ -1,0 +1,1859 @@
+{
+  "version": "1.0.0",
+  "timestamp": 1784238630433,
+  "systems": {
+    "pet": {
+      "slots": [
+        {
+          "slotId": "normal-1",
+          "statId": "maxCriticalRate"
+        },
+        {
+          "slotId": "normal-2",
+          "statId": "maxCriticalRate"
+        },
+        {
+          "slotId": "normal-3",
+          "statId": "maxCriticalRate"
+        },
+        {
+          "slotId": "normal-4",
+          "statId": "maxCriticalRate"
+        },
+        {
+          "slotId": "normal-5",
+          "statId": "maxCriticalRate"
+        },
+        {
+          "slotId": "normal-6",
+          "statId": "maxCriticalRate"
+        },
+        {
+          "slotId": "normal-7",
+          "statId": "maxCriticalRate"
+        },
+        {
+          "slotId": "normal-8",
+          "statId": "maxCriticalRate"
+        },
+        {
+          "slotId": "normal-9",
+          "statId": "maxCriticalRate"
+        },
+        {
+          "slotId": "normal-10",
+          "statId": "maxCriticalRate"
+        },
+        {
+          "slotId": "covenant-1",
+          "statId": "allAttackUp"
+        },
+        {
+          "slotId": "covenant-2",
+          "statId": "allSkillAmp"
+        },
+        {
+          "slotId": "covenant-3",
+          "statId": "allSkillAmp"
+        },
+        {
+          "slotId": "covenant-4",
+          "statId": "ignoreResistSkillAmp"
+        },
+        {
+          "slotId": "covenant-5",
+          "statId": "ignoreResistSkillAmp"
+        },
+        {
+          "slotId": "covenant-6",
+          "statId": "ignoreResistSkillAmp"
+        },
+        {
+          "slotId": "covenant-7",
+          "statId": "ignorePenetration"
+        },
+        {
+          "slotId": "covenant-8",
+          "statId": "ignorePenetration"
+        },
+        {
+          "slotId": "covenant-9",
+          "statId": "str"
+        },
+        {
+          "slotId": "covenant-10",
+          "statId": "defense"
+        },
+        {
+          "slotId": "trust-1",
+          "statId": "ignoreResistSkillAmp"
+        },
+        {
+          "slotId": "trust-2",
+          "statId": "ignoreResistCriticalRate"
+        },
+        {
+          "slotId": "trust-3",
+          "statId": "allAttackUp"
+        },
+        {
+          "slotId": "trust-4",
+          "statId": "allAttackUp"
+        },
+        {
+          "slotId": "trust-5",
+          "statId": "defense"
+        },
+        {
+          "slotId": "trust-6",
+          "statId": "damageReduction"
+        },
+        {
+          "slotId": "trust-7",
+          "statId": "resistDown"
+        },
+        {
+          "slotId": "trust-8",
+          "statId": "resistStun"
+        },
+        {
+          "slotId": "trust-9",
+          "statId": "ignoreResistStun"
+        },
+        {
+          "slotId": "trust-10",
+          "statId": "defenseRate"
+        }
+      ],
+      "includeTranscendence": false
+    },
+    "stellar": {
+      "nodeStates": {
+        "1": {
+          "id": 1,
+          "isActive": true,
+          "statId": "pveDefense",
+          "level": 4,
+          "colorKey": "emptiness"
+        },
+        "2": {
+          "id": 2,
+          "isActive": true,
+          "statId": "pveDefense",
+          "level": 2,
+          "colorKey": "emptiness"
+        },
+        "3": {
+          "id": 3,
+          "isActive": true,
+          "statId": "pvePenetration",
+          "level": 3,
+          "colorKey": "emptiness"
+        },
+        "4": {
+          "id": 4,
+          "isActive": true,
+          "statId": "pvePenetration",
+          "level": 5,
+          "colorKey": "emptiness"
+        },
+        "5": {
+          "id": 5,
+          "isActive": true,
+          "statId": "dex",
+          "level": 3,
+          "colorKey": "emptiness"
+        },
+        "6": {
+          "id": 6,
+          "isActive": true,
+          "statId": "ignoreAccuracy",
+          "level": 4,
+          "colorKey": "emptiness"
+        },
+        "7": {
+          "id": 7,
+          "isActive": true,
+          "statId": "ignoreAccuracy",
+          "level": 3,
+          "colorKey": "emptiness"
+        },
+        "8": {
+          "id": 8,
+          "isActive": true,
+          "statId": "hp",
+          "level": 3,
+          "colorKey": "emptiness"
+        },
+        "9": {
+          "id": 9,
+          "isActive": true,
+          "statId": "dex",
+          "level": 2,
+          "colorKey": "emptiness"
+        },
+        "10": {
+          "id": 10,
+          "isActive": true,
+          "statId": "pveDefense",
+          "level": 4,
+          "colorKey": "emptiness"
+        },
+        "11": {
+          "id": 11,
+          "isActive": true,
+          "statId": "defense",
+          "level": 3,
+          "colorKey": "emptiness"
+        },
+        "12": {
+          "id": 12,
+          "isActive": true,
+          "statId": "defense",
+          "level": 4,
+          "colorKey": "emptiness"
+        },
+        "13": {
+          "id": 13,
+          "isActive": true,
+          "statId": "defense",
+          "level": 3,
+          "colorKey": "emptiness"
+        },
+        "14": {
+          "id": 14,
+          "isActive": true,
+          "statId": "allAttackUp",
+          "level": 3,
+          "colorKey": "emptiness"
+        },
+        "15": {
+          "id": 15,
+          "isActive": true,
+          "statId": "allAttackUp",
+          "level": 3,
+          "colorKey": "emptiness"
+        },
+        "16": {
+          "id": 16,
+          "isActive": true,
+          "statId": "allAttackUp",
+          "level": 2,
+          "colorKey": "emptiness"
+        },
+        "17": {
+          "id": 17,
+          "isActive": true,
+          "statId": "hp",
+          "level": 3,
+          "colorKey": "emptiness"
+        },
+        "18": {
+          "id": 18,
+          "isActive": true,
+          "statId": "hp",
+          "level": 4,
+          "colorKey": "emptiness"
+        },
+        "19": {
+          "id": 19,
+          "isActive": true,
+          "statId": "ignoreAccuracy",
+          "level": 3,
+          "colorKey": "fury"
+        },
+        "20": {
+          "id": 20,
+          "isActive": true,
+          "statId": "pveDamageReduction",
+          "level": 1,
+          "colorKey": "fury"
+        },
+        "21": {
+          "id": 21,
+          "isActive": true,
+          "statId": "pveDamageReduction",
+          "level": 3,
+          "colorKey": "fury"
+        },
+        "22": {
+          "id": 22,
+          "isActive": true,
+          "statId": "str",
+          "level": 1,
+          "colorKey": "fury"
+        },
+        "23": {
+          "id": 23,
+          "isActive": true,
+          "statId": "ignoreEvasion",
+          "level": 1,
+          "colorKey": "fury"
+        },
+        "24": {
+          "id": 24,
+          "isActive": true,
+          "statId": "pveIgnorePenetration",
+          "level": 2,
+          "colorKey": "fury"
+        },
+        "25": {
+          "id": 25,
+          "isActive": true,
+          "statId": "pvpResistSkillAmp",
+          "level": 1,
+          "colorKey": "fury"
+        },
+        "26": {
+          "id": 26,
+          "isActive": true,
+          "statId": "pvpResistSkillAmp",
+          "level": 2,
+          "colorKey": "fury"
+        },
+        "27": {
+          "id": 27,
+          "isActive": true,
+          "statId": "pvpResistSkillAmp",
+          "level": 2,
+          "colorKey": "fury"
+        },
+        "28": {
+          "id": 28,
+          "isActive": true,
+          "statId": "penetration",
+          "level": 2,
+          "colorKey": "fury"
+        },
+        "29": {
+          "id": 29,
+          "isActive": true,
+          "statId": "ignoreAccuracy",
+          "level": 2,
+          "colorKey": "emptiness"
+        },
+        "30": {
+          "id": 30,
+          "isActive": true,
+          "statId": "dex",
+          "level": 4,
+          "colorKey": "emptiness"
+        },
+        "31": {
+          "id": 31,
+          "isActive": true,
+          "statId": "defense",
+          "level": 2,
+          "colorKey": "emptiness"
+        },
+        "32": {
+          "id": 32,
+          "isActive": true,
+          "statId": "resistCriticalDamage",
+          "level": 4,
+          "colorKey": "emptiness"
+        },
+        "33": {
+          "id": 33,
+          "isActive": true,
+          "statId": "resistCriticalDamage",
+          "level": 3,
+          "colorKey": "emptiness"
+        },
+        "34": {
+          "id": 34,
+          "isActive": true,
+          "statId": "resistCriticalDamage",
+          "level": 3,
+          "colorKey": "emptiness"
+        },
+        "35": {
+          "id": 35,
+          "isActive": true,
+          "statId": "criticalDamage",
+          "level": 4,
+          "colorKey": "emptiness"
+        },
+        "36": {
+          "id": 36,
+          "isActive": true,
+          "statId": "criticalDamage",
+          "level": 4,
+          "colorKey": "emptiness"
+        },
+        "37": {
+          "id": 37,
+          "isActive": true,
+          "statId": "criticalDamage",
+          "level": 3,
+          "colorKey": "emptiness"
+        },
+        "38": {
+          "id": 38,
+          "isActive": true,
+          "statId": "criticalDamage",
+          "level": 3,
+          "colorKey": "emptiness"
+        },
+        "39": {
+          "id": 39,
+          "isActive": true,
+          "statId": "criticalDamage",
+          "level": 3,
+          "colorKey": "emptiness"
+        },
+        "40": {
+          "id": 40,
+          "isActive": true,
+          "statId": "criticalDamage",
+          "level": 3,
+          "colorKey": "emptiness"
+        }
+      }
+    },
+    "stellarForce": {
+      "crystals": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      }
+    },
+    "honorMedal": {
+      "slotStates": {
+        "captain-1": {
+          "statId": "str"
+        },
+        "captain-2": {
+          "statId": "int"
+        },
+        "captain-3": {
+          "statId": "int"
+        },
+        "captain-4": {
+          "statId": "hp"
+        },
+        "general-1": {
+          "statId": "resistSkillAmp"
+        },
+        "general-2": {
+          "statId": "attackRate"
+        },
+        "general-3": {
+          "statId": "attackRate"
+        },
+        "general-4": {
+          "statId": "attackRate"
+        },
+        "general-5": {
+          "statId": "defenseRate"
+        },
+        "general-6": {
+          "statId": "ignoreEvasion"
+        }
+      },
+      "rankLevels": {
+        "captain": 10,
+        "general": 10,
+        "commander": 1,
+        "hero": 1,
+        "legend": 1
+      }
+    },
+    "costumes": {
+      "slots": [
+        {
+          "slotId": "suit-regular-1",
+          "statId": "maxCriticalRate"
+        },
+        {
+          "slotId": "suit-regular-2",
+          "statId": "maxCriticalRate"
+        },
+        {
+          "slotId": "suit-regular-3",
+          "statId": "maxCriticalRate"
+        },
+        {
+          "slotId": "suit-epic-1",
+          "statId": "allAttackUp_grade_2"
+        },
+        {
+          "slotId": "force-wings-regular-1",
+          "statId": "criticalDamage"
+        },
+        {
+          "slotId": "force-wings-regular-2",
+          "statId": "criticalDamage"
+        },
+        {
+          "slotId": "force-wings-regular-3",
+          "statId": "criticalDamage"
+        }
+      ]
+    },
+    "equipment": {
+      "configuredWeapons": {
+        "weapon-sub": {
+          "id": "demonite_crystal",
+          "baseUpgradeLevel": 20,
+          "extremeUpgradeLevel": 0,
+          "divineUpgradeLevel": 0,
+          "epicOptionStat": "criticalDamage",
+          "epicOptionLevel": 6,
+          "masterEpicOption": null,
+          "masterEpicOptionLevel": 1,
+          "epicOptionType": "normal",
+          "slots": [
+            {
+              "isActive": true,
+              "selectedStat": "criticalDamage"
+            },
+            {
+              "isActive": true,
+              "selectedStat": "criticalDamage"
+            },
+            {
+              "isActive": false,
+              "selectedStat": null
+            }
+          ],
+          "isExtended": false
+        },
+        "weapon-main": {
+          "id": "demonite_blade",
+          "baseUpgradeLevel": 17,
+          "extremeUpgradeLevel": 4,
+          "divineUpgradeLevel": 10,
+          "epicOptionStat": "allSkillAmp",
+          "epicOptionLevel": 6,
+          "masterEpicOption": null,
+          "masterEpicOptionLevel": 1,
+          "epicOptionType": "normal",
+          "slots": [
+            {
+              "isActive": true,
+              "selectedStat": "swordSkillAmp"
+            },
+            {
+              "isActive": true,
+              "selectedStat": "swordSkillAmp"
+            },
+            {
+              "isActive": false,
+              "selectedStat": null
+            }
+          ],
+          "isExtended": false
+        }
+      },
+      "configuredRings": {
+        "ring-1": {
+          "id": "tempus_ring"
+        },
+        "ring-2": {
+          "id": "tyrants_ring"
+        },
+        "ring-3": {
+          "id": "ring_of_luck_3"
+        },
+        "ring-4": {
+          "id": "critical_ring_3"
+        }
+      },
+      "configuredBelts": {
+        "belt-1": {
+          "id": "chaos_fighter_belt",
+          "currentLevel": 15
+        }
+      },
+      "configuredCharms": {
+        "charm": {
+          "id": "ruby_charm",
+          "currentLevel": 7
+        }
+      },
+      "configuredCarnelians": {
+        "carnelian": {
+          "id": "chaos_carnelian",
+          "currentLevel": 15
+        }
+      },
+      "configuredArcanas": {
+        "arcana-2": {
+          "id": "arcana_of_chaos",
+          "currentLevel": 15
+        },
+        "arcana-1": {
+          "id": "arcana_of_guardian",
+          "currentLevel": 15
+        }
+      },
+      "configuredArmors": {
+        "armor-boots": {
+          "id": "palladium_shoes_light",
+          "baseUpgradeLevel": 20,
+          "extremeUpgradeLevel": 0,
+          "divineUpgradeLevel": 0,
+          "epicOptionStat": null,
+          "epicOptionLevel": 1,
+          "masterEpicOption": "craftsman_huge_shoes_resist_skill_amp",
+          "masterEpicOptionLevel": 1,
+          "epicOptionType": "master",
+          "slots": [
+            {
+              "isActive": true,
+              "selectedStat": "swordSkillAmp"
+            },
+            {
+              "isActive": true,
+              "selectedStat": "swordSkillAmp"
+            },
+            {
+              "isActive": true,
+              "selectedStat": "swordSkillAmp"
+            }
+          ],
+          "isExtended": true
+        },
+        "armor-helmet": {
+          "id": "archridium_helmet_medium",
+          "baseUpgradeLevel": 20,
+          "extremeUpgradeLevel": 0,
+          "divineUpgradeLevel": 0,
+          "epicOptionStat": null,
+          "epicOptionLevel": 2,
+          "masterEpicOption": "craftsman_huge_helmet_critical_damage",
+          "masterEpicOptionLevel": 2,
+          "epicOptionType": "master",
+          "slots": [
+            {
+              "isActive": true,
+              "selectedStat": "criticalDamage"
+            },
+            {
+              "isActive": true,
+              "selectedStat": "criticalDamage"
+            },
+            {
+              "isActive": true,
+              "selectedStat": "swordSkillAmp"
+            }
+          ],
+          "isExtended": true
+        },
+        "armor-body": {
+          "id": "sigmetal_body_light",
+          "baseUpgradeLevel": 20,
+          "extremeUpgradeLevel": 3,
+          "divineUpgradeLevel": 13,
+          "epicOptionStat": null,
+          "epicOptionLevel": 3,
+          "masterEpicOption": "master_body_defense",
+          "masterEpicOptionLevel": 3,
+          "epicOptionType": "master",
+          "slots": [
+            {
+              "isActive": true,
+              "selectedStat": "swordSkillAmp"
+            },
+            {
+              "isActive": true,
+              "selectedStat": "swordSkillAmp"
+            },
+            {
+              "isActive": true,
+              "selectedStat": "maxCriticalRate"
+            }
+          ],
+          "isExtended": true
+        },
+        "gloves": {
+          "id": "sigmetal_gauntlet_light",
+          "baseUpgradeLevel": 20,
+          "extremeUpgradeLevel": 3,
+          "divineUpgradeLevel": 13,
+          "epicOptionStat": null,
+          "epicOptionLevel": 2,
+          "masterEpicOption": "master_gauntlet_defense",
+          "masterEpicOptionLevel": 2,
+          "epicOptionType": "master",
+          "slots": [
+            {
+              "isActive": true,
+              "selectedStat": "swordSkillAmp"
+            },
+            {
+              "isActive": true,
+              "selectedStat": "swordSkillAmp"
+            },
+            {
+              "isActive": true,
+              "selectedStat": "maxCriticalRate"
+            }
+          ],
+          "isExtended": true
+        }
+      },
+      "configuredEpaulets": {
+        "epaulet": {
+          "id": "demonite_epaulet_of_fighter"
+        }
+      },
+      "configuredVehicles": {
+        "bike": {
+          "id": "pw5-bike",
+          "baseUpgradeLevel": 20,
+          "extremeUpgradeLevel": 0,
+          "divineUpgradeLevel": 0,
+          "epicOptionStat": "allSkillAmp",
+          "epicOptionLevel": 4,
+          "masterEpicOption": null,
+          "masterEpicOptionLevel": 1,
+          "epicOptionType": "normal",
+          "slots": [
+            {
+              "isActive": true,
+              "selectedStat": "maxCriticalRate"
+            },
+            {
+              "isActive": true,
+              "selectedStat": "maxCriticalRate"
+            },
+            {
+              "isActive": false,
+              "selectedStat": null
+            }
+          ],
+          "isExtended": false
+        }
+      },
+      "configuredEarrings": {
+        "earring-1": {
+          "id": "defensive_earring_plus8",
+          "selectedVaryingStats": [],
+          "chaosUpgradeLevel": 15
+        },
+        "earring-2": {
+          "id": "defensive_earring_plus8",
+          "selectedVaryingStats": [],
+          "chaosUpgradeLevel": 15
+        }
+      },
+      "configuredAmulets": {
+        "amulet": {
+          "id": "gaia_force_amulet_high",
+          "selectedVaryingStats": [
+            {
+              "statId": "criticalDamage",
+              "value": 7
+            },
+            {
+              "statId": "criticalDamage",
+              "value": 7
+            },
+            {
+              "statId": "allSkillAmp",
+              "value": 4
+            }
+          ],
+          "chaosUpgradeLevel": 15
+        }
+      },
+      "configuredBracelets": {
+        "bracelet-2": {
+          "id": "turmacans_bracelet_low",
+          "selectedVaryingStats": [
+            {
+              "statId": "allSkillAmp",
+              "value": 2
+            },
+            {
+              "statId": "allSkillAmp",
+              "value": 2
+            },
+            {
+              "statId": "allAttackUp",
+              "value": 20
+            }
+          ],
+          "chaosUpgradeLevel": 15
+        },
+        "bracelet-1": {
+          "id": "turmacans_bracelet_low",
+          "selectedVaryingStats": [
+            {
+              "statId": "allSkillAmp",
+              "value": 2
+            },
+            {
+              "statId": "allSkillAmp",
+              "value": 3
+            },
+            {
+              "statId": "allAttackUp",
+              "value": 20
+            }
+          ],
+          "chaosUpgradeLevel": 15
+        }
+      },
+      "configuredBrooches": {
+        "brooch": {
+          "id": "unique_brooch_low",
+          "selectedSlot": {
+            "statId": "cancelIgnoreDamageReduction",
+            "value": 70
+          },
+          "selectedVaryingStats": [
+            {
+              "statId": "allAttackUp",
+              "value": 17
+            },
+            {
+              "statId": "ignorePenetration",
+              "value": 30
+            },
+            {
+              "statId": "pveAllSkillAmp",
+              "value": 2
+            }
+          ]
+        }
+      },
+      "configuredTalismans": {
+        "talisman": {
+          "id": "chaos_talisman_of_destruction",
+          "currentLevel": 0
+        }
+      }
+    },
+    "essenceRune": {
+      "equippedRunes": [
+        {
+          "id": "hp",
+          "level": 15
+        },
+        {
+          "id": "hp2",
+          "level": 20
+        },
+        null,
+        {
+          "id": "defenseRate",
+          "level": 20
+        },
+        null,
+        {
+          "id": "attackRate",
+          "level": 20
+        },
+        null,
+        null,
+        {
+          "id": "critDmg2",
+          "level": 7
+        },
+        {
+          "id": "defense",
+          "level": 15
+        },
+        {
+          "id": "defense2",
+          "level": 20
+        },
+        null,
+        null,
+        null,
+        {
+          "id": "skillExp",
+          "level": 10
+        },
+        {
+          "id": "partyExp",
+          "level": 10
+        },
+        {
+          "id": "petExp",
+          "level": 10
+        },
+        {
+          "id": "alzDropAmount",
+          "level": 15
+        },
+        {
+          "id": "alzDropRate",
+          "level": 15
+        },
+        {
+          "id": "alzBombChance",
+          "level": 15
+        },
+        {
+          "id": "resistDown",
+          "level": 10
+        },
+        {
+          "id": "resistKnockBack",
+          "level": 10
+        },
+        {
+          "id": "resistStun",
+          "level": 10
+        },
+        {
+          "id": "str",
+          "level": 10
+        },
+        null,
+        {
+          "id": "dex",
+          "level": 10
+        },
+        null,
+        {
+          "id": "int",
+          "level": 10
+        },
+        {
+          "id": "int2",
+          "level": 20
+        },
+        {
+          "id": "mp",
+          "level": 15
+        },
+        {
+          "id": "attack",
+          "level": 15
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "id": "hpAbsorb",
+          "level": 3
+        },
+        null,
+        {
+          "id": "swordSkillAmp",
+          "level": 4
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "id": "maxCriticalRate",
+          "level": 3
+        },
+        {
+          "id": "dmgReduction",
+          "level": 5
+        },
+        {
+          "id": "dmgReduction2",
+          "level": 5
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "id": "resistCritDMG",
+          "level": 10
+        },
+        null,
+        null,
+        null,
+        {
+          "id": "ignoreResistSkillAmp",
+          "level": 5
+        },
+        null,
+        null
+      ]
+    },
+    "karmaRune": {
+      "equippedRunes": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "achievement": {
+      "achievements": [
+        {
+          "id": "4105",
+          "isCompleted": false,
+          "selectedMilestone": 4
+        },
+        {
+          "id": "10013",
+          "isCompleted": true,
+          "selectedMilestone": 0
+        },
+        {
+          "id": "10014",
+          "isCompleted": true,
+          "selectedMilestone": 0
+        },
+        {
+          "id": "10015",
+          "isCompleted": true,
+          "selectedMilestone": 0
+        },
+        {
+          "id": "10016",
+          "isCompleted": true,
+          "selectedMilestone": 0
+        }
+      ]
+    },
+    "collection": {
+      "collectionProgress": {
+        "lake-in-dusk-i": 100,
+        "lake-in-dusk-ii": 60,
+        "ruina-station-i": 60,
+        "ruina-station-ii": 30,
+        "frozen-tower-of-undead-b1f-ii": 30,
+        "ruler-boss-beginner-i": 30,
+        "ruler-boss-beginner-ii": 0,
+        "general-upgrade": 60,
+        "extreme-upgrade": 30,
+        "force-wing": 30,
+        "mercenary": 60,
+        "hells-research-support-i": 100,
+        "hells-research-support-ii": 100,
+        "hells-research-support-iii": 100,
+        "hells-research-support-iv": 100,
+        "hells-research-support-v": 100,
+        "hells-research-support-vi": 30,
+        "hells-research-support-viii": 30,
+        "hells-research-support-ix": 30,
+        "hells-research-support-x": 30,
+        "warrior-of-the-battlefield-iv": 30,
+        "advanced-core-collection-i": 100,
+        "collect-extractum-medium-i": 100,
+        "collect-extractum-medium-ii": 60,
+        "collect-extractum-medium-iii": 60,
+        "collect-extractum-high-i": 60,
+        "collect-extractum-high-ii": 60,
+        "collect-extractum-high-iii": 30,
+        "collect-extractum-highest-i": 60,
+        "collect-extractum-highest-ii": 60,
+        "collect-extractum-highest-iii": 30,
+        "collect-extractum-ultimate-i": 30,
+        "collect-extractum-ultimate-ii": 30,
+        "collection-experience-x": 100,
+        "bloody-ice-ii": 60,
+        "desert-scream-ii": 30,
+        "port-lux-ii": 30,
+        "fort-ruina-ii": 30,
+        "undead-ground-ii": 30,
+        "senillinea-ii": 30,
+        "bloody-ice-i": 30,
+        "desert-scream-i": 30,
+        "green-despair-i": 30,
+        "volcanic-citadel-ii": 30,
+        "illusion-castle-radiant-hall-ii": 30,
+        "altar-of-siena-b1f-ii": 30,
+        "altar-of-siena-b2f-ii": 30,
+        "steamer-crazy-ii": 30,
+        "hazardous-valley-ii": 30,
+        "eternal-chaos-arena-ii": 30,
+        "forgotten-temple-b2f-awakened": 30,
+        "illusion-castle-radiant-hall-apocrypha": 30,
+        "forgotten-temple-b3f": 30,
+        "devils-tower-ii": 30,
+        "flame-dimension-ii": 100,
+        "tower-of-the-dead-b1f-i": 30,
+        "volcanic-citadel-i": 60,
+        "tower-of-the-dead-b2f-i": 30,
+        "forgotten-temple-b1f-i": 60,
+        "forbidden-island-i": 30,
+        "forgotten-temple-b2f-i": 60,
+        "illusion-castle-radiant-hall-i": 30,
+        "altar-of-siena-b1f-i": 60,
+        "steamer-crazy-i": 30,
+        "hazardous-valley-i": 100,
+        "maquinas-outpost-i": 60,
+        "lost-research": 30,
+        "eternal-chaos-arena-i": 30,
+        "tower-of-undead-b3f-i": 60,
+        "forgotten-temple-b2f-awakend-i": 60,
+        "forbidden-island-awakened-i": 60,
+        "ic-underworld-apocrypha-i": 60,
+        "ic-radiant-hall-apocrypha-i": 60,
+        "acheron-arena-i": 100,
+        "pandemonium-i": 60,
+        "devils-tower-i": 100
+      },
+      "activeCategory": "dungeon",
+      "activeCollection": "devils-tower-i"
+    },
+    "customStats": {
+      "entries": []
+    },
+    "overlordMastery": {
+      "skillStates": {
+        "allAttackI": {
+          "currentLevel": 5
+        },
+        "allAttackII": {
+          "currentLevel": 5
+        },
+        "allAttackIII": {
+          "currentLevel": 5
+        },
+        "critDmgI": {
+          "currentLevel": 5
+        },
+        "critDmgII": {
+          "currentLevel": 3
+        },
+        "ignoreResistCriticalRate": {
+          "currentLevel": 5
+        },
+        "attackRateI": {
+          "currentLevel": 5
+        },
+        "accuracyI": {
+          "currentLevel": 5
+        },
+        "attackRateII": {
+          "currentLevel": 5
+        },
+        "accuracyII": {
+          "currentLevel": 5
+        },
+        "addDmgI": {
+          "currentLevel": 5
+        },
+        "penetrationI": {
+          "currentLevel": 5
+        },
+        "addDmgII": {
+          "currentLevel": 5
+        },
+        "penetrationII": {
+          "currentLevel": 3
+        },
+        "defenseI": {
+          "currentLevel": 5
+        },
+        "dmgReduction": {
+          "currentLevel": 5
+        },
+        "defenseII": {
+          "currentLevel": 5
+        },
+        "hpUpI": {
+          "currentLevel": 5
+        },
+        "resistCriticalDamage": {
+          "currentLevel": 5
+        },
+        "hpUpII": {
+          "currentLevel": 5
+        },
+        "resistKnockback": {
+          "currentLevel": 5
+        },
+        "resistDown": {
+          "currentLevel": 5
+        },
+        "resistStun": {
+          "currentLevel": 5
+        },
+        "resistSkillAmp": {
+          "currentLevel": 5
+        },
+        "ignoreAccuracyI": {
+          "currentLevel": 5
+        },
+        "ignorePenetrationI": {
+          "currentLevel": 5
+        },
+        "ignoreAccuracyII": {
+          "currentLevel": 5
+        },
+        "ignorePenetrationII": {
+          "currentLevel": 3
+        }
+      },
+      "availableOp": 411,
+      "selectedCategory": "defense"
+    },
+    "passiveSkills": {
+      "selectedSkills": [
+        {
+          "id": "sixth-sense",
+          "level": 3
+        },
+        {
+          "id": "sharp-eyes",
+          "level": 9
+        },
+        {
+          "id": "reflex",
+          "level": 9
+        },
+        {
+          "id": "offensive-sense",
+          "level": 9
+        },
+        {
+          "id": "impact-control",
+          "level": 3
+        },
+        {
+          "id": "eyes-of-mind",
+          "level": 3
+        }
+      ]
+    },
+    "mythLevel": {
+      "nodeStats": {
+        "1": {
+          "statKey": "pvpCancelIgnoreDamageReduction",
+          "level": 5
+        },
+        "2": {
+          "statKey": "ignoreDamageReduction",
+          "level": 5
+        },
+        "3": {
+          "statKey": "pveIgnoreEvasion",
+          "level": 10
+        },
+        "4": {
+          "statKey": "pvpCancelIgnoreDamageReduction",
+          "level": 4
+        },
+        "5": {
+          "statKey": "pvpCancelIgnoreDamageReduction",
+          "level": 4
+        },
+        "6": {
+          "statKey": "cancelIgnoreDamageReduction",
+          "level": 4
+        },
+        "7": {
+          "statKey": "cancelIgnoreDamageReduction",
+          "level": 4
+        },
+        "8": {
+          "statKey": "pvpAllAttackUp",
+          "level": 4
+        },
+        "9": {
+          "statKey": "pveIgnoreDamageReduction",
+          "level": 5
+        },
+        "10": {
+          "statKey": "pveCancelIgnoreDamageReduction",
+          "level": 5
+        },
+        "11": {
+          "statKey": "pvpDamageReduction",
+          "level": 2
+        },
+        "12": {
+          "statKey": "cancelIgnorePenetration",
+          "level": 3
+        },
+        "13": {
+          "statKey": "normalDamageUp",
+          "level": 3
+        },
+        "14": {
+          "statKey": "cancelIgnorePenetration",
+          "level": 3
+        },
+        "15": {
+          "statKey": "pvpIgnoreDamageReduction",
+          "level": 2
+        },
+        "16": {
+          "statKey": "pveIgnoreEvasion",
+          "level": 10
+        },
+        "17": {
+          "statKey": "resistSkillAmp",
+          "level": 1
+        },
+        "18": {
+          "statKey": "resistCriticalDamage",
+          "level": 1
+        },
+        "19": {
+          "statKey": "ignoreResistCriticalDamage",
+          "level": 1
+        },
+        "20": {
+          "statKey": "resistCriticalDamage",
+          "level": 1
+        },
+        "21": {
+          "statKey": "resistCriticalDamage",
+          "level": 1
+        },
+        "22": {
+          "statKey": "ignoreResistCriticalDamage",
+          "level": 1
+        },
+        "23": {
+          "statKey": "pvpIgnoreResistCriticalDamage",
+          "level": 1
+        },
+        "24": {
+          "statKey": "pvpAddDamage",
+          "level": 4
+        },
+        "25": {
+          "statKey": "resistCriticalDamage",
+          "level": 1
+        },
+        "26": {
+          "statKey": "pveDefenseRate",
+          "level": 1
+        },
+        "27": {
+          "statKey": "hp",
+          "level": 3
+        },
+        "28": {
+          "statKey": "allAttackUp",
+          "level": 4
+        },
+        "29": {
+          "statKey": "hp",
+          "level": 3
+        },
+        "30": {
+          "statKey": "pvpAttackRate",
+          "level": 1
+        },
+        "31": {
+          "statKey": "pvpAddDamage",
+          "level": 4
+        },
+        "32": {
+          "statKey": "resistSkillAmp",
+          "level": 1
+        },
+        "33": {
+          "statKey": "pveIgnoreAccuracy",
+          "level": 8
+        },
+        "34": {
+          "statKey": "cancelIgnoreEvasion",
+          "level": 7
+        },
+        "35": {
+          "statKey": "defense",
+          "level": 1
+        },
+        "36": {
+          "statKey": "ignoreEvasion",
+          "level": 6
+        },
+        "37": {
+          "statKey": "cancelIgnoreEvasion",
+          "level": 8
+        },
+        "38": {
+          "statKey": "pveIgnoreEvasion",
+          "level": 9
+        },
+        "39": {
+          "statKey": "pvpIgnoreDamageReduction",
+          "level": 4
+        },
+        "40": {
+          "statKey": "resistSkillAmp",
+          "level": 1
+        },
+        "41": {
+          "statKey": "pveDefense",
+          "level": 1
+        },
+        "42": {
+          "statKey": "ignoreDamageReduction",
+          "level": 2
+        },
+        "43": {
+          "statKey": "hp",
+          "level": 3
+        },
+        "44": {
+          "statKey": "cancelIgnoreDamageReduction",
+          "level": 2
+        },
+        "45": {
+          "statKey": "pveAllAttackUp",
+          "level": 2
+        },
+        "46": {
+          "statKey": "pveIgnoreDamageReduction",
+          "level": 3
+        },
+        "47": {
+          "statKey": "pveDefenseRate",
+          "level": 5
+        },
+        "48": {
+          "statKey": "pveDefense",
+          "level": 4
+        },
+        "49": {
+          "statKey": "defenseRate",
+          "level": 6
+        },
+        "50": {
+          "statKey": "hp",
+          "level": 2
+        },
+        "51": {
+          "statKey": "pvpAttackRate",
+          "level": 6
+        },
+        "52": {
+          "statKey": "pvpAddDamage",
+          "level": 4
+        },
+        "53": {
+          "statKey": "hp",
+          "level": 3
+        },
+        "54": {
+          "statKey": "pvpIgnorePenetration",
+          "level": 1
+        },
+        "55": {
+          "statKey": "defenseRate",
+          "level": 5
+        },
+        "56": {
+          "statKey": "defense",
+          "level": 2
+        },
+        "57": {
+          "statKey": "hp",
+          "level": 2
+        },
+        "58": {
+          "statKey": "pveCancelIgnorePenetration",
+          "level": 1
+        },
+        "59": {
+          "statKey": "pveAddDamage",
+          "level": 3
+        },
+        "60": {
+          "statKey": "pvpIgnorePenetration",
+          "level": 2
+        },
+        "61": {
+          "statKey": "pvpCancelIgnoreDamageReduction",
+          "level": 3
+        },
+        "62": {
+          "statKey": "hp",
+          "level": 3
+        },
+        "63": {
+          "statKey": "hp",
+          "level": 3
+        },
+        "64": {
+          "statKey": "pveNormalDamageUp",
+          "level": 2
+        },
+        "65": {
+          "statKey": "pveNormalDamageUp",
+          "level": 3
+        },
+        "66": {
+          "statKey": "pvpAccuracy",
+          "level": 4
+        },
+        "67": {
+          "statKey": "pvpEvasion",
+          "level": 6
+        },
+        "68": {
+          "statKey": "evasion",
+          "level": 6
+        },
+        "69": {
+          "statKey": "pvpNormalDamageUp",
+          "level": 2
+        },
+        "70": {
+          "statKey": "pvpEvasion",
+          "level": 10
+        },
+        "71": {
+          "statKey": "pvpEvasion",
+          "level": 7
+        },
+        "72": {
+          "statKey": "defense",
+          "level": 2
+        },
+        "73": {
+          "statKey": "accuracy",
+          "level": 7
+        },
+        "74": {
+          "statKey": "pveNormalDamageUp",
+          "level": 3
+        },
+        "75": {
+          "statKey": "pveAccuracy",
+          "level": 6
+        },
+        "76": {
+          "statKey": "pveDefense",
+          "level": 1
+        },
+        "77": {
+          "statKey": "hp",
+          "level": 2
+        },
+        "78": {
+          "statKey": "pvpAllAttackUp",
+          "level": 2
+        }
+      }
+    },
+    "class": {
+      "selectedClass": "force_blader",
+      "statDistribution": {
+        "str": 349,
+        "int": 287,
+        "dex": 778
+      },
+      "remainingPoints": 0
+    },
+    "battleModes": {
+      "selectedMode": null,
+      "selectedAttackSkillId": null
+    },
+    "battleAura": {
+      "selectedAuraId": null
+    },
+    "classPassiveSkills": {
+      "selectedClass": "force_blader",
+      "passiveSkills": {
+        "earth_guard": 40,
+        "wind_movement": 50,
+        "aqua_vitality": 60,
+        "force_blader_mastery": 101,
+        "astral_enchant": 14
+      }
+    },
+    "goldMerit": {
+      "slotStates": {
+        "evasion-tier-1": {
+          "currentLevel": 3
+        },
+        "defense-rate-tier-1": {
+          "currentLevel": 5
+        },
+        "ignore-accuracy-tier-1": {
+          "currentLevel": 3
+        },
+        "defense-rate-tier-2": {
+          "currentLevel": 10
+        },
+        "ignore-accuracy-tier-2": {
+          "currentLevel": 10
+        },
+        "defense-rate-tier-3": {
+          "currentLevel": 15
+        },
+        "cancel-ignore-evasion-tier-2": {
+          "currentLevel": 10
+        },
+        "defense-rate-expand-tier-1": {
+          "currentLevel": 1
+        },
+        "defense-rate-expand-tier-2": {
+          "currentLevel": 1
+        },
+        "defense-rate-expand-tier-3": {
+          "currentLevel": 1
+        },
+        "penetration-tier-1": {
+          "currentLevel": 3
+        },
+        "additional-damage-tier-1": {
+          "currentLevel": 3
+        },
+        "ignore-damage-reduction-tier-1": {
+          "currentLevel": 3
+        },
+        "penetration-tier-2": {
+          "currentLevel": 5
+        },
+        "additional-damage-tier-2": {
+          "currentLevel": 5
+        },
+        "penetration-tier-3": {
+          "currentLevel": 10
+        },
+        "additional-damage-tier-3": {
+          "currentLevel": 10
+        },
+        "ignore-damage-reduction-tier-3": {
+          "currentLevel": 10
+        },
+        "additional-damage-expand-tier-1": {
+          "currentLevel": 1
+        },
+        "damage-reduce-tier-1": {
+          "currentLevel": 3
+        },
+        "defense-tier-1": {
+          "currentLevel": 5
+        },
+        "ignore-penetration-tier-1": {
+          "currentLevel": 3
+        },
+        "cancel-ignore-damage-reduce-tier-1": {
+          "currentLevel": 10
+        },
+        "ignore-penetration-tier-2": {
+          "currentLevel": 10
+        },
+        "damage-reduce-tier-3": {
+          "currentLevel": 15
+        },
+        "ignore-penetration-tier-3": {
+          "currentLevel": 10
+        },
+        "defense-expand-tier-1": {
+          "currentLevel": 1
+        },
+        "defense-expand-tier-2": {
+          "currentLevel": 1
+        },
+        "defense-expand-tier-3": {
+          "currentLevel": 1
+        }
+      },
+      "selectedCategory": "ignore-accuracy"
+    },
+    "platinumMerit": {
+      "slotStates": {},
+      "selectedCategory": "fierce-spirit",
+      "specialMasteryStates": {}
+    },
+    "diamondMerit": {
+      "slotStates": {},
+      "selectedCategory": "steadfast-resolution",
+      "selectedSubcategory": "resolution-strike",
+      "specialMasteryStates": {},
+      "specialMasteryPassiveLevel": 1
+    },
+    "force-wing": {
+      "slots": [
+        {
+          "slotId": "force-wing-slot-1",
+          "statId": "pveIgnorePenetration",
+          "level": 5
+        },
+        {
+          "slotId": "force-wing-slot-2",
+          "statId": "pveDefense",
+          "level": 5
+        },
+        {
+          "slotId": "force-wing-slot-3",
+          "statId": "resistDown",
+          "level": 4
+        },
+        {
+          "slotId": "force-wing-slot-4",
+          "statId": "pvpNormalDamageUp",
+          "level": 4
+        },
+        {
+          "slotId": "force-wing-slot-5",
+          "statId": "pvpAllAttackUp_weak",
+          "level": 5
+        },
+        {
+          "slotId": "force-wing-slot-6",
+          "statId": "pvpPenetration",
+          "level": 4
+        },
+        {
+          "slotId": "force-wing-slot-7",
+          "statId": "pveIgnorePenetration",
+          "level": 5
+        },
+        {
+          "slotId": "force-wing-slot-8",
+          "statId": "pveDefense",
+          "level": 5
+        },
+        {
+          "slotId": "force-wing-slot-9",
+          "statId": "resistKnockback",
+          "level": 4
+        },
+        {
+          "slotId": "force-wing-slot-10",
+          "statId": "pveNormalDamageUp",
+          "level": 4
+        },
+        {
+          "slotId": "force-wing-slot-11",
+          "statId": "pveAllSkillAmp",
+          "level": 3
+        },
+        {
+          "slotId": "force-wing-slot-12",
+          "statId": "pveCriticalDamage",
+          "level": 3
+        }
+      ],
+      "forceWingLevel": 238
+    },
+    "buffs": {
+      "activeBuffs": [
+        {
+          "id": "gm-buff-5"
+        },
+        {
+          "id": "vital-force"
+        },
+        {
+          "id": "sharpness"
+        },
+        {
+          "id": "inspire"
+        },
+        {
+          "id": "morale-shout"
+        },
+        {
+          "id": "force-hardness"
+        },
+        {
+          "id": "cube-seeker-3"
+        },
+        {
+          "id": "fire-blade"
+        },
+        {
+          "id": "bless-of-unity"
+        },
+        {
+          "id": "platinum-buff-unique"
+        }
+      ]
+    },
+    "potions": {
+      "activePotions": [
+        {
+          "id": "holy-water-fighter"
+        },
+        {
+          "id": "holy-water-critical-strike"
+        }
+      ]
+    },
+    "artifact": {
+      "configuredArtifacts": {
+        "dawn": null,
+        "dusk": null,
+        "midnight": null
+      }
+    },
+    "optimizerTarget": {
+      "version": 1,
+      "selectedMonsterId": null,
+      "selectedMonster": null,
+      "enemyConfig": {
+        "level": 200,
+        "defense": 0,
+        "defenseRate": 0,
+        "damageReduction": 0,
+        "damageReductionPercent": 0,
+        "evasion": 0,
+        "finalDamageDecrease": 0,
+        "ignoreAccuracy": 0,
+        "ignorePenetration": 0,
+        "resistCriticalDamage": 0,
+        "resistCriticalRate": 0,
+        "resistSkillAmp": 0,
+        "cancelIgnoreEvasion": 0
+      }
+    }
+  }
+}
